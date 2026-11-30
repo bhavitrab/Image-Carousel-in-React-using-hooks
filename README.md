@@ -1,5 +1,5 @@
 # Ex05 Image Carousel
-## Date:
+## Date:30-11-26
 
 ## AIM
 To create a Image Carousel using React 
